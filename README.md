@@ -191,10 +191,13 @@ Most of my work is full-stack web development, alongside UI/UX, automation and i
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=abisheksubedi16&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=60A5FA&area=true&area_color=8B5CF6&hide_border=true&custom_title=Contribution%20Graph" width="100%" alt="Contribution activity graph for abisheksubedi16" />
 </p>
 
+<!--
+  FALLBACK: if the github-readme-stats cards above stop loading (the public
+  instance is sometimes rate-limited), replace those two <img> tags with these:
 
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abisheksubedi16&theme=tokyonight" width="49%" alt="GitHub statistics for abisheksubedi16" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abisheksubedi16&theme=tokyonight" width="400" alt="Most used programming languages for abisheksubedi16" />
-
+-->
 
 <!-- ===================== BEYOND CODING ===================== -->
 ## Beyond Coding
